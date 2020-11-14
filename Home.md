@@ -1,1 +1,1 @@
-Welcome to the share_enterprice_issues wiki!
+1.首页 [主要介绍提问题的模板]
